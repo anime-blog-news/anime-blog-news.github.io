@@ -1,0 +1,416 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/x-icon" href="./favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Anime News Blog - Neueste Anime-Nachrichten</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      body {
+        background: linear-gradient(135deg, #1e293b 0%, #7c3aed 50%, #1e293b 100%);
+        min-height: 100vh;
+        font-family: system-ui, -apple-system, sans-serif;
+      }
+      .hero-bg {
+        background-image: url('./assets/anime-hero-bg-BzILWnBs.png');
+        background-size: cover;
+        background-position: center;
+      }
+      .card {
+        background: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(12px);
+        border: 1px solid rgba(147, 51, 234, 0.3);
+      }
+      .card:hover {
+        background: rgba(255, 255, 255, 0.2);
+      }
+      .gradient-text {
+        background: linear-gradient(to right, #a855f7, #ec4899);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+      }
+      .animate-pulse {
+        animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: .5; }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="bg-black bg-opacity-20 backdrop-blur-md border-b border-purple-500 border-opacity-20 sticky top-0 z-50">
+      <div class="container mx-auto px-4 py-4">
+        <div class="flex items-center justify-between">
+          <h1 class="text-2xl font-bold gradient-text">
+            Anime News Blog
+          </h1>
+          <nav class="hidden md:flex items-center space-x-6">
+            <a href="#" class="text-white hover:text-purple-400 transition-colors">Home</a>
+            <a href="#" class="text-white hover:text-purple-400 transition-colors">News</a>
+            <a href="#" class="text-white hover:text-purple-400 transition-colors">Reviews</a>
+            <a href="#" class="text-white hover:text-purple-400 transition-colors">Manga</a>
+            <a href="#" class="text-white hover:text-purple-400 transition-colors">Filme</a>
+            <button class="bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded-lg text-sm">
+              🔄 Autoposter aktiv
+            </button>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative h-96 overflow-hidden hero-bg">
+      <div class="absolute inset-0 bg-black bg-opacity-50"></div>
+      <div class="relative container mx-auto px-4 h-full flex items-center">
+        <div class="text-white max-w-2xl">
+          <h2 class="text-5xl font-bold mb-4 gradient-text">
+            Neueste Anime-Nachrichten
+          </h2>
+          <p class="text-xl mb-6 text-gray-200">
+            Bleib auf dem Laufenden mit den aktuellsten News aus der Anime-Welt. 
+            Automatisch aktualisiert alle 30 Minuten mit KI-generierten Bildern.
+          </p>
+          <div class="flex flex-wrap gap-3">
+            <span class="bg-purple-600 text-white px-4 py-2 rounded-lg">
+              ⏰ Live Updates
+            </span>
+            <span class="bg-pink-600 text-white px-4 py-2 rounded-lg">
+              🎨 KI-generierte Bilder
+            </span>
+            <span class="bg-green-600 text-white px-4 py-2 rounded-lg animate-pulse">
+              🤖 Autoposter aktiv
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Search Section -->
+    <section class="container mx-auto px-4 py-8">
+      <div class="max-w-md mx-auto">
+        <div class="relative">
+          <input
+            type="text"
+            placeholder="Suche nach Anime, Manga oder News..."
+            class="w-full pl-10 pr-4 py-3 bg-white bg-opacity-10 backdrop-blur-md border border-purple-500 border-opacity-30 rounded-lg text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-purple-500"
+          />
+          <span class="absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-400">🔍</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Posts Section -->
+    <section class="container mx-auto px-4 pb-12">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        
+        <!-- Post 1 -->
+        <div class="card rounded-lg overflow-hidden hover:scale-105 transition-transform duration-300">
+          <div class="relative">
+            <img 
+              src="https://via.placeholder.com/400x250/7c3aed/ffffff?text=Demon+Slayer+S4" 
+              alt="Demon Slayer Staffel 4"
+              class="w-full h-48 object-cover"
+            />
+            <span class="absolute top-3 left-3 bg-purple-600 text-white px-3 py-1 rounded-lg text-sm">
+              News
+            </span>
+          </div>
+          <div class="p-6">
+            <h3 class="text-white text-lg font-bold mb-2 hover:text-purple-400 transition-colors">
+              Demon Slayer: Neue Staffel offiziell bestätigt
+            </h3>
+            <p class="text-gray-300 mb-4">
+              Die beliebte Anime-Serie erhält eine weitere Staffel mit noch spektakuläreren Kämpfen und emotionalen Momenten.
+            </p>
+            <div class="flex flex-wrap gap-2 mb-4">
+              <span class="text-purple-300 border border-purple-500 border-opacity-50 px-2 py-1 rounded text-sm">Demon Slayer</span>
+              <span class="text-purple-300 border border-purple-500 border-opacity-50 px-2 py-1 rounded text-sm">Anime</span>
+              <span class="text-purple-300 border border-purple-500 border-opacity-50 px-2 py-1 rounded text-sm">Neue Staffel</span>
+            </div>
+            <div class="flex items-center justify-between text-sm text-gray-400 mb-4">
+              <span>19. August 2025 um 14:30</span>
+              <span>von Anime News Bot</span>
+            </div>
+            <div class="flex items-center justify-between">
+              <div class="flex items-center space-x-4 text-sm text-gray-400">
+                <span>👁️ 1,250</span>
+                <span>❤️ 89</span>
+                <span>💬 23</span>
+              </div>
+              <button class="bg-purple-600 hover:bg-purple-700 text-white px-4 py-2 rounded-lg text-sm">
+                Lesen
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Post 2 -->
+        <div class="card rounded-lg overflow-hidden hover:scale-105 transition-transform duration-300">
+          <div class="relative">
+            <img 
+              src="https://via.placeholder.com/400x250/ec4899/ffffff?text=Attack+on+Titan+Review" 
+              alt="Attack on Titan Review"
+              class="w-full h-48 object-cover"
+            />
+            <span class="absolute top-3 left-3 bg-purple-600 text-white px-3 py-1 rounded-lg text-sm">
+              Reviews
+            </span>
+          </div>
+          <div class="p-6">
+            <h3 class="text-white text-lg font-bold mb-2 hover:text-purple-400 transition-colors">
+              Attack on Titan: Finale Review - Ein würdiges Ende
+            </h3>
+            <p class="text-gray-300 mb-4">
+              Das finale Kapitel der epischen Serie wird ausführlich analysiert und bewertet.
+            </p>
+            <div class="flex flex-wrap gap-2 mb-4">
+              <span class="text-purple-300 border border-purple-500 border-opacity-50 px-2 py-1 rounded text-sm">Attack on Titan</span>
+              <span class="text-purple-300 border border-purple-500 border-opacity-50 px-2 py-1 rounded text-sm">Review</span>
+              <span class="text-purple-300 border border-purple-500 border-opacity-50 px-2 py-1 rounded text-sm">Finale</span>
+            </div>
+            <div class="flex items-center justify-between text-sm text-gray-400 mb-4">
+              <span>19. August 2025 um 13:15</span>
+              <span>von Anime News Bot</span>
+            </div>
+            <div class="flex items-center justify-between">
+              <div class="flex items-center space-x-4 text-sm text-gray-400">
+                <span>👁️ 2,100</span>
+                <span>❤️ 156</span>
+                <span>💬 45</span>
+              </div>
+              <button class="bg-purple-600 hover:bg-purple-700 text-white px-4 py-2 rounded-lg text-sm">
+                Lesen
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Post 3 -->
+        <div class="card rounded-lg overflow-hidden hover:scale-105 transition-transform duration-300">
+          <div class="relative">
+            <img 
+              src="https://via.placeholder.com/400x250/10b981/ffffff?text=Studio+Ghibli+2025" 
+              alt="Studio Ghibli Film 2025"
+              class="w-full h-48 object-cover"
+            />
+            <span class="absolute top-3 left-3 bg-purple-600 text-white px-3 py-1 rounded-lg text-sm">
+              Filme
+            </span>
+          </div>
+          <div class="p-6">
+            <h3 class="text-white text-lg font-bold mb-2 hover:text-purple-400 transition-colors">
+              Studio Ghibli kündigt neuen Film für 2025 an
+            </h3>
+            <p class="text-gray-300 mb-4">
+              Das legendäre Studio arbeitet an einem neuen Meisterwerk unter der Regie von Hayao Miyazaki.
+            </p>
+            <div class="flex flex-wrap gap-2 mb-4">
+              <span class="text-purple-300 border border-purple-500 border-opacity-50 px-2 py-1 rounded text-sm">Studio Ghibli</span>
+              <span class="text-purple-300 border border-purple-500 border-opacity-50 px-2 py-1 rounded text-sm">Miyazaki</span>
+              <span class="text-purple-300 border border-purple-500 border-opacity-50 px-2 py-1 rounded text-sm">2025</span>
+            </div>
+            <div class="flex items-center justify-between text-sm text-gray-400 mb-4">
+              <span>19. August 2025 um 12:00</span>
+              <span>von Anime News Bot</span>
+            </div>
+            <div class="flex items-center justify-between">
+              <div class="flex items-center space-x-4 text-sm text-gray-400">
+                <span>👁️ 3,200</span>
+                <span>❤️ 234</span>
+                <span>💬 67</span>
+              </div>
+              <button class="bg-purple-600 hover:bg-purple-700 text-white px-4 py-2 rounded-lg text-sm">
+                Lesen
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Post 4 -->
+        <div class="card rounded-lg overflow-hidden hover:scale-105 transition-transform duration-300">
+          <div class="relative">
+            <img 
+              src="https://via.placeholder.com/400x250/f59e0b/ffffff?text=My+Hero+Academia" 
+              alt="My Hero Academia Community"
+              class="w-full h-48 object-cover"
+            />
+            <span class="absolute top-3 left-3 bg-purple-600 text-white px-3 py-1 rounded-lg text-sm">
+              Community
+            </span>
+          </div>
+          <div class="p-6">
+            <h3 class="text-white text-lg font-bold mb-2 hover:text-purple-400 transition-colors">
+              My Hero Academia erreicht 50 Millionen Fans weltweit
+            </h3>
+            <p class="text-gray-300 mb-4">
+              Die beliebte Superhelden-Serie feiert einen neuen Meilenstein in der Community.
+            </p>
+            <div class="flex flex-wrap gap-2 mb-4">
+              <span class="text-purple-300 border border-purple-500 border-opacity-50 px-2 py-1 rounded text-sm">My Hero Academia</span>
+              <span class="text-purple-300 border border-purple-500 border-opacity-50 px-2 py-1 rounded text-sm">Community</span>
+              <span class="text-purple-300 border border-purple-500 border-opacity-50 px-2 py-1 rounded text-sm">Meilenstein</span>
+            </div>
+            <div class="flex items-center justify-between text-sm text-gray-400 mb-4">
+              <span>19. August 2025 um 11:45</span>
+              <span>von Anime News Bot</span>
+            </div>
+            <div class="flex items-center justify-between">
+              <div class="flex items-center space-x-4 text-sm text-gray-400">
+                <span>👁️ 4,500</span>
+                <span>❤️ 312</span>
+                <span>💬 89</span>
+              </div>
+              <button class="bg-purple-600 hover:bg-purple-700 text-white px-4 py-2 rounded-lg text-sm">
+                Lesen
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Post 5 -->
+        <div class="card rounded-lg overflow-hidden hover:scale-105 transition-transform duration-300">
+          <div class="relative">
+            <img 
+              src="https://via.placeholder.com/400x250/8b5cf6/ffffff?text=Jujutsu+Kaisen" 
+              alt="Jujutsu Kaisen Seasonal"
+              class="w-full h-48 object-cover"
+            />
+            <span class="absolute top-3 left-3 bg-purple-600 text-white px-3 py-1 rounded-lg text-sm">
+              Seasonal
+            </span>
+          </div>
+          <div class="p-6">
+            <h3 class="text-white text-lg font-bold mb-2 hover:text-purple-400 transition-colors">
+              Jujutsu Kaisen dominiert die Winter 2025 Saison
+            </h3>
+            <p class="text-gray-300 mb-4">
+              Die Serie setzt neue Maßstäbe für Action-Anime in der aktuellen Saison.
+            </p>
+            <div class="flex flex-wrap gap-2 mb-4">
+              <span class="text-purple-300 border border-purple-500 border-opacity-50 px-2 py-1 rounded text-sm">Jujutsu Kaisen</span>
+              <span class="text-purple-300 border border-purple-500 border-opacity-50 px-2 py-1 rounded text-sm">Winter 2025</span>
+              <span class="text-purple-300 border border-purple-500 border-opacity-50 px-2 py-1 rounded text-sm">Action</span>
+            </div>
+            <div class="flex items-center justify-between text-sm text-gray-400 mb-4">
+              <span>19. August 2025 um 10:30</span>
+              <span>von Anime News Bot</span>
+            </div>
+            <div class="flex items-center justify-between">
+              <div class="flex items-center space-x-4 text-sm text-gray-400">
+                <span>👁️ 2,800</span>
+                <span>❤️ 198</span>
+                <span>💬 54</span>
+              </div>
+              <button class="bg-purple-600 hover:bg-purple-700 text-white px-4 py-2 rounded-lg text-sm">
+                Lesen
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Post 6 -->
+        <div class="card rounded-lg overflow-hidden hover:scale-105 transition-transform duration-300">
+          <div class="relative">
+            <img 
+              src="https://via.placeholder.com/400x250/ef4444/ffffff?text=One+Piece+News" 
+              alt="One Piece News"
+              class="w-full h-48 object-cover"
+            />
+            <span class="absolute top-3 left-3 bg-purple-600 text-white px-3 py-1 rounded-lg text-sm">
+              News
+            </span>
+          </div>
+          <div class="p-6">
+            <h3 class="text-white text-lg font-bold mb-2 hover:text-purple-400 transition-colors">
+              One Piece: Neue Saga angekündigt - Elbaf Arc beginnt
+            </h3>
+            <p class="text-gray-300 mb-4">
+              Die Strohhut-Piraten begeben sich auf ihr nächstes großes Abenteuer im Elbaf Arc.
+            </p>
+            <div class="flex flex-wrap gap-2 mb-4">
+              <span class="text-purple-300 border border-purple-500 border-opacity-50 px-2 py-1 rounded text-sm">One Piece</span>
+              <span class="text-purple-300 border border-purple-500 border-opacity-50 px-2 py-1 rounded text-sm">Elbaf Arc</span>
+              <span class="text-purple-300 border border-purple-500 border-opacity-50 px-2 py-1 rounded text-sm">Neue Saga</span>
+            </div>
+            <div class="flex items-center justify-between text-sm text-gray-400 mb-4">
+              <span>19. August 2025 um 09:15</span>
+              <span>von Anime News Bot</span>
+            </div>
+            <div class="flex items-center justify-between">
+              <div class="flex items-center space-x-4 text-sm text-gray-400">
+                <span>👁️ 5,600</span>
+                <span>❤️ 445</span>
+                <span>💬 123</span>
+              </div>
+              <button class="bg-purple-600 hover:bg-purple-700 text-white px-4 py-2 rounded-lg text-sm">
+                Lesen
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Autoposter Status -->
+      <div class="mt-12 text-center">
+        <div class="card rounded-lg p-6 max-w-md mx-auto">
+          <h3 class="text-white text-lg font-bold mb-4">🤖 Autoposter Status</h3>
+          <div class="space-y-2 text-gray-300">
+            <p>✅ Aktiv und läuft alle 30 Minuten</p>
+            <p>🎨 KI-Bilder werden automatisch generiert</p>
+            <p>📊 Daten von Jikan API (MyAnimeList)</p>
+            <p>🔄 Letztes Update: vor 5 Minuten</p>
+          </div>
+          <div class="mt-4">
+            <span class="bg-green-600 text-white px-4 py-2 rounded-lg text-sm animate-pulse">
+              🟢 Live & Automatisch
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black bg-opacity-30 backdrop-blur-md border-t border-purple-500 border-opacity-20 py-8">
+      <div class="container mx-auto px-4">
+        <div class="text-center text-gray-400">
+          <p class="mb-2">© 2025 Anime News Blog. Automatisch generierte Inhalte mit KI-Bildern.</p>
+          <p class="text-sm">Updates alle 30 Minuten • Powered by AI • Jikan API • DALL-E</p>
+          <div class="mt-4 flex justify-center space-x-4">
+            <span class="text-purple-400">🤖 AI-Powered</span>
+            <span class="text-pink-400">🎨 KI-Bilder</span>
+            <span class="text-green-400">🔄 Auto-Updates</span>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Simple auto-refresh simulation
+      setInterval(() => {
+        const statusElements = document.querySelectorAll('.animate-pulse');
+        statusElements.forEach(el => {
+          el.style.opacity = '0.5';
+          setTimeout(() => {
+            el.style.opacity = '1';
+          }, 500);
+        });
+      }, 30000); // Every 30 seconds for demo
+
+      // Add some interactivity
+      document.querySelectorAll('.card').forEach(card => {
+        card.addEventListener('mouseenter', () => {
+          card.style.transform = 'scale(1.02)';
+        });
+        card.addEventListener('mouseleave', () => {
+          card.style.transform = 'scale(1)';
+        });
+      });
+    </script>
+  </body>
+</html>
+
